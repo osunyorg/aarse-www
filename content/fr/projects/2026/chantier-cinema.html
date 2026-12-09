@@ -15,7 +15,7 @@ meta:
     slug: "chantier-cinema"
   dates:
     created_at: 2025-12-04T12:28:27+01:00
-    updated_at: 2026-12-09T19:17:51+01:00
+    updated_at: 2026-12-09T19:19:33+01:00
     published_at: 2025-12-04T12:28:27+01:00
 search:
   id: "9766ca48-a00c-492e-90e4-612345cd0eb9"
@@ -28,7 +28,7 @@ search:
   summary: >-
     <p> Atelier mensuel entre membres pour échanger autour de nos projets de films en cours, où chacun·e peut faire rebondir ses idées, recevoir le feedback bienveillant de ses pairs, à la fois trouver du soutien et confronter son travail à un premier regard extérieur.</p>
   body: >-
-    <p>Agenda </p>  <p>Nous sommes en train de choisir la date du prochain chantier !</p>
+    <p>Prochains ateliers </p>  <p>À Marseille (13), Nice et Mandelieu-la-Napoule (06).</p>  <p>Nous sommes en train de choisir la date du prochain chantier !</p>
 
 year: 2026
 date: 2026-01-01
@@ -91,31 +91,33 @@ taxonomies:
 
 
 contents_reading_time:
-  seconds: 3
+  seconds: 5
   text: >-
     moins d'une minute
 contents:
   - kind: block
     template: agenda
     title: >-
-      Agenda
+      Prochains ateliers
     slug: >-
-      agenda
+      prochains-ateliers
     ranks:
       base: 2
       self: 2
+      children: 3
     top:
       active: true
       title: 
         value: >-
-          Agenda
+          Prochains ateliers
         heading: 2
-
+      description: >-
+        <p>À Marseille (13), Nice et Mandelieu-la-Napoule (06).</p>
     data:
       mode: selection
       kinds:
-        parent: true
-        child: true
+        parent: false
+        child: false
         recurring: true
       options:
         categories: false
@@ -126,13 +128,20 @@ contents:
         status: false
 
       layout: list
-
+      description: >-
+        <p>À Marseille (13), Nice et Mandelieu-la-Napoule (06).</p>
       no_event_message: >-
         Nous sommes en train de choisir la date du prochain chantier !
       title_link: ""
       events:
+        - permalink: "/agenda/2026/chantier-cinema-13/"
+          path: "/events/2026/12/09-chantier-cinema-13"
+          slug: "chantier-cinema-13"
+          file: "content/fr/events/2026/12/09-chantier-cinema-13.html"
+          name: >-
+            Chantier Cinéma 13
 
-      quantity: 0
+      quantity: 1
 
   - kind: block
     template: contact
