@@ -15,6 +15,10 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/agenda/type/projection/index.html"
+to = "/agenda/gt/progdiff/"
+
+[[redirects]]
 from = "/personnes/categories/fiction/index.html"
 to = "/membres/categories/profils/fiction/"
 
@@ -115,6 +119,10 @@ from = "/personnes/categories/postes/realisation/index.html"
 to = "/membres/categories/postes/realisation/"
 
 [[redirects]]
+from = "/agenda/type/apero/index.html"
+to = "/agenda/gt/aperos/"
+
+[[redirects]]
 from = "/personnes/categories/localisation/bouches-du-rhone-13/index.html"
 to = "/membres/categories/localisation/bouches-du-rhone-13/"
 
@@ -143,6 +151,10 @@ from = "/agenda/localisation/nice/index.html"
 to = "/agenda/localisation/aarse-06/nice/"
 
 [[redirects]]
+from = "/agenda/type/atelier/index.html"
+to = "/agenda/gt/chantiercinema/"
+
+[[redirects]]
 from = "/agenda/2026/adieu-sauvage/projection-debat-againt-the-tide/index.html"
 to = "/agenda/2026/vraidevrai-marseille-2026/varado/"
 
@@ -161,6 +173,10 @@ to = "/membres/categories/college-solidaire/"
 [[redirects]]
 from = "/archives-expositions/index.html"
 to = "/projections/archives-expositions/"
+
+[[redirects]]
+from = "/agenda/type/index.html"
+to = "/agenda/gt/"
 
 [[redirects]]
 from = "/personnes/categories/postes/scenario/index.html"
