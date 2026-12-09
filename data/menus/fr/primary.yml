@@ -33,17 +33,28 @@ items:
   target: "/membres/"
   kind: page
   new_tab: false
-  children: []
-  descendants_targets: []
+  children:
+  - title: Actualités
+    slug: actualites
+    target: "/actualites/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/posts"
+    file: content/fr/posts/_index.html
+  - title: Annuaire des membres
+    slug: annuaire-des-membres
+    target: "/membres/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/persons"
+    file: content/fr/persons/_index.html
+  descendants_targets:
+  - "/actualites/"
+  - "/membres/"
   path: "/persons"
   file: content/fr/persons/_index.html
-- title: Actualités
-  slug: actualites
-  target: "/actualites/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/posts"
-  file: content/fr/posts/_index.html
 
